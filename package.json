@@ -1,0 +1,7 @@
+{
+  "name": "caixa-joia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Painel financeiro simples para vendedoras de semijoias MEI.",
+  "engines": { "node": ">=18" }
+}
